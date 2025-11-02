@@ -1,0 +1,4 @@
+project_id = "jybequvwrepxxjwodsxo"
+
+[functions.generate-quiz]
+verify_jwt = true
